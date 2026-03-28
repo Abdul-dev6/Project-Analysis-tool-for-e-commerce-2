@@ -4,15 +4,15 @@
   <img src="./assets/photos/favicon.png" alt="SalesVista Logo" width="100"/>
 </p>
 
-*Powerful Analytics for E-Commerce Growth*
+<h1>Powerful Analytics for E-Commerce Growth</h1>
 
 ---
 
 ## 🚀 Live Demo & Repository
-- **Live Demo**: [Insert Live Demo Link Here]
-- **Repository**: [Insert Repository Link Here]
+- **Live Demo**: [SalesVista](https://abdul-dev6.github.io/Project-Analysis-tool-for-e-commerce-2/)
+- **Repository**: [SalesVista](https://github.com/Abdul-dev6/Project-Analysis-tool-for-e-commerce-2)
 
-## 📖 Project Overview
+## 📖 Project Overviewa
 SalesVista is an intelligent dashboard and analytics platform designed specifically for e-commerce growth. It enables multi-channel sellers to track sales, monitor customer behavior, manage product inventories across multiple platforms (like Amazon, Daraz, and Ebay), and optimize revenue—all from one centralized, visually stunning, and responsive interface.
 
 ## ✨ Key Features
@@ -52,8 +52,7 @@ Since this is a client-side web application without complex build steps, running
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/salesvista.git
-   ```
+git clone https://github.com/Abdul-dev6/Project-Analysis-tool-for-e-commerce-2.git   ```
 2. **Navigate to the project directory**:
    ```bash
    cd salesvista
@@ -69,6 +68,7 @@ Since this is a client-side web application without complex build steps, running
      python -m http.server 8000
      ```
 4. **Access the Application**: Open your browser and navigate to 
+[SalesVista](https://abdul-dev6.github.io/Project-Analysis-tool-for-e-commerce-2/)
 
 ## 📸 Screenshots
 ![alt ss](assets/photos/s1.png)
