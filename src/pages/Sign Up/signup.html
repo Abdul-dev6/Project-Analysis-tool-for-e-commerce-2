@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SalesVista | Sign Up</title>
+  <link rel="shortcut icon" href="../../../assets/photos/favicon.png" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script type="module" src="../constants/module.js" defer></script>
+  <link href="https://cdn.jsdelivr.net/npm/flowbite@2.2.1/dist/flowbite.min.css" rel="stylesheet" />
+  <style>
+    .gradient-bg {
+      background: linear-gradient(-45deg, #eff6ff, #f3e8ff, #e0e7ff, #fdf4ff);
+      background-size: 400% 400%;
+      animation: gradient 15s ease infinite;
+    }
+
+    .dark .gradient-bg {
+      background: linear-gradient(-45deg, #0f172a, #312e81, #1e1b4b, #2e1065);
+      background-size: 400% 400%;
+      animation: gradient 15s ease infinite;
+    }
+
+    @keyframes gradient {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+  </style>
+</head>
+
+<body
+  class="gradient-bg text-gray-900 dark:text-white transition-colors duration-300 flex flex-col min-h-screen antialiased selection:bg-blue-200 dark:selection:bg-blue-800">
+  <nav
+    class="bg-white/50 dark:bg-gray-900/50 backdrop-blur-xl border-b border-white/40 dark:border-gray-800/60 sticky top-0 z-50 px-4 py-3 transition-colors duration-300">
+    <div class="flex items-center justify-between max-w-screen-xl mx-auto">
+
+      <div class="flex items-center gap-3">
+        <img src="../../../assets/photos/favicon.png" class="w-8 rounded-full shadow-md ring-2 ring-white/50" />
+        <h1
+          class="font-black text-xl bg-clip-text text-transparent bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 dark:from-blue-400 dark:via-indigo-400 dark:to-purple-400 tracking-tight">
+          SalesVista</h1>
+      </div>
+
+      <ul class="hidden md:flex gap-8 font-medium text-gray-600 dark:text-gray-300">
+        <li><a href="../../../index.html"
+            class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Home</a></li>
+        <li><a href="../../../src/pages/about/about.html"
+            class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">About</a></li>
+        <li><a href="../../../src/pages/contact/contact.html"
+            class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Contact</a></li>
+        <button
+          class="theme-toggle flex items-center gap-2 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+          id="theme-toggle">
+          <i class="fa-solid fa-moon"></i> Theme
+        </button>
+      </ul>
+
+      <ul class="hidden md:flex gap-4 font-medium">
+        <li><a href="../../../src/pages/Sign Up/signup.html"
+            class="px-5 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white shadow-md shadow-blue-500/20 transition-all">Sign
+            Up</a></li>
+        <li><a href="../../../src/pages/Sign in/Signin.html"
+            class="px-4 py-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">Sign
+            In</a></li>
+      </ul>
+
+      <button id="menu-btn" class="md:hidden text-2xl text-gray-800 dark:text-white">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <div id="menu" class="hidden flex-col gap-4 mt-4 md:hidden">
+      <a href="../../../index.html" class="block">Home</a>
+      <a href="../../../src/pages/about/about.html" class="block">About</a>
+      <a href="../../../src/pages/contact/contact.html" class="block">Contact</a>
+      <a href="../../../src/pages/Sign Up/signup.html" class="block">Sign Up</a>
+      <a href="../../../src/pages/Sign in/Signin.html" class="block">Sign In</a>
+    </div>
+  </nav>
+
+  <!-- Sign Up Form -->
+  <main class="flex-grow flex justify-center items-center px-4 py-12 relative z-10 w-full overflow-hidden">
+    <div
+      class="w-full max-w-md bg-white/70 dark:bg-gray-900/70 backdrop-blur-2xl p-8 rounded-3xl shadow-[0_8px_32px_rgba(31,38,135,0.15)] dark:shadow-[0_8px_32px_rgba(0,0,0,0.5)] border border-white/60 dark:border-gray-700/50 relative z-10">
+
+      <!-- Decorative blurred orbs -->
+      <div
+        class="absolute -top-16 -right-16 w-32 h-32 bg-blue-300/40 dark:bg-blue-600/30 rounded-full blur-2xl pointer-events-none mix-blend-multiply dark:mix-blend-screen">
+      </div>
+      <div
+        class="absolute -bottom-16 -left-16 w-40 h-40 bg-purple-300/40 dark:bg-purple-600/30 rounded-full blur-2xl pointer-events-none mix-blend-multiply dark:mix-blend-screen">
+      </div>
+
+      <div class="relative z-10">
+        <h2 class="text-3xl font-extrabold text-center mb-2 tracking-tight text-gray-900 dark:text-white">Create Account
+        </h2>
+        <p class="text-center font-medium text-gray-500 dark:text-gray-400 mb-8">Join the ultimate seller platform
+          today.</p>
+
+        <form class="flex flex-col gap-5">
+          <div>
+            <label for="fullname" class="block mb-2 text-sm font-bold text-gray-800 dark:text-gray-200">Full
+              Name</label>
+            <input type="text" id="fullname" placeholder="John Doe"
+              class="w-full px-4 py-3 rounded-xl bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all shadow-inner"
+              required>
+          </div>
+
+          <div>
+            <label for="email" class="block mb-2 text-sm font-bold text-gray-800 dark:text-gray-200">Email
+              Address</label>
+            <input type="email" id="email" placeholder="example@company.com"
+              class="w-full px-4 py-3 rounded-xl bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all shadow-inner"
+              required>
+          </div>
+
+          <div>
+            <label for="password" class="block mb-2 text-sm font-bold text-gray-800 dark:text-gray-200">Password</label>
+            <input type="password" id="password" placeholder="••••••••"
+              class="w-full px-4 py-3 rounded-xl bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all shadow-inner"
+              required>
+          </div>
+
+          <div>
+            <label for="confirm-password" class="block mb-2 text-sm font-bold text-gray-800 dark:text-gray-200">Confirm
+              Password</label>
+            <input type="password" id="confirm-password" placeholder="••••••••"
+              class="w-full px-4 py-3 rounded-xl bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all shadow-inner"
+              required>
+          </div>
+
+          <div class="flex items-center mt-2">
+            <input id="terms" type="checkbox"
+              class="w-4 h-4 rounded bg-white/50 border-gray-300 dark:bg-gray-800/50 dark:border-gray-600 focus:ring-blue-500">
+            <label for="terms" class="ml-2 text-sm font-medium text-gray-600 dark:text-gray-300">I agree to the <a
+                href="#" class="text-blue-600 dark:text-blue-400 hover:text-indigo-600 hover:underline">terms &
+                conditions</a></label>
+          </div>
+
+          <button type="submit"
+            class="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 shadow-lg shadow-blue-500/30 text-white py-3 rounded-lg mt-3 font-semibold w-full transition-all tracking-wide">
+            CREATE ACCOUNT
+          </button>
+
+          <p class="text-center font-medium text-sm text-gray-600 dark:text-gray-400 mt-4">
+            Already have an account? <a href="../../../src/pages/Sign in/Signin.html"
+              class="text-blue-600 dark:text-blue-400 hover:text-indigo-600 font-bold hover:underline transition-colors">Sign
+              In</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer
+    class="bg-white/50 dark:bg-gray-900/50 backdrop-blur-lg border-t border-white/60 dark:border-gray-800/80 mt-auto">
+    <div class="w-full mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
+      <span class="text-sm text-gray-500 dark:text-gray-400 sm:text-center">© 2026 <a href="#"
+          class="hover:underline text-blue-600 dark:text-blue-400 font-semibold">SalesVista™</a>. All Rights Reserved.
+      </span>
+      <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-gray-500 dark:text-gray-400 sm:mt-0">
+        <li><a href="../../../index.html" class="hover:underline me-4 md:me-6">Home</a></li>
+        <li><a href="../../../src/pages/about/about.html" class="hover:underline me-4 md:me-6">About</a></li>
+        <li><a href="../../../src/pages/contact/contact.html" class="hover:underline me-4 md:me-6">Contact us</a></li>
+        <li><a href="../../../src/pages/Sign in/Signin.html" class="hover:underline me-4 md:me-6">Sign in</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
+</html>

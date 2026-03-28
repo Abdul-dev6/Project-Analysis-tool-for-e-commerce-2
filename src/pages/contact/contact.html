@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SalesVista | Contact</title>
+    <link rel="shortcut icon" href="../../../assets/photos/favicon.png" type="image/x-icon">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script type="module" src="../constants/module.js" defer></script>
+</head>
+
+<body
+    class="bg-slate-50 dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 antialiased selection:bg-blue-200 dark:selection:bg-blue-800 flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+
+    <nav
+        class="bg-white/80 dark:bg-gray-900/80 backdrop-blur-lg border-b border-gray-200 dark:border-gray-800 sticky top-0 z-50 px-4 py-3 transition-colors duration-300">
+        <div class="flex items-center justify-between max-w-screen-xl mx-auto">
+
+            <div class="flex items-center gap-3">
+                <img src="../../../assets/photos/favicon.png" class="w-8 rounded-full shadow-sm" />
+                <h1 class="font-extrabold text-xl text-blue-600 dark:text-blue-400 tracking-tight">SalesVista</h1>
+            </div>
+
+            <ul class="hidden md:flex gap-8 font-medium text-gray-600 dark:text-gray-300">
+                <li><a href="../../../index.html"
+                        class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Home</a></li>
+                <li><a href="../../../src/pages/about/about.html"
+                        class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">About</a></li>
+                <li><a href="../../../src/pages/contact/contact.html"
+                        class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Contact</a></li>
+                <button
+                    class="theme-toggle flex items-center gap-2 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                    id="theme-toggle">
+                    <i class="fa-solid fa-moon"></i> Theme
+                </button>
+            </ul>
+
+            <ul class="hidden md:flex gap-4 font-medium">
+                <li><a href="../../../src/pages/Sign Up/signup.html"
+                        class="px-4 py-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">Sign
+                        Up</a></li>
+                <li><a href="../../../src/pages/Sign in/Signin.html"
+                        class="px-5 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white shadow-md shadow-blue-500/20 transition-all">Sign
+                        In</a></li>
+            </ul>
+
+            <button id="menu-btn" class="md:hidden text-2xl text-gray-800 dark:text-white">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="menu" class="hidden flex-col gap-4 mt-4 md:hidden">
+            <a href="../../../index.html" class="block">Home</a>
+            <a href="../../../src/pages/about/about.html" class="block">About</a>
+            <a href="../../../src/pages/contact/contact.html" class="block">Contact</a>
+            <a href="../../../src/pages/Sign Up/signup.html" class="block">Sign Up</a>
+            <a href="../../../src/pages/Sign in/Signin.html" class="block">Sign In</a>
+        </div>
+    </nav>
+
+    <!-- Form Section -->
+    <main class="flex-grow flex flex-col items-center justify-center py-12 px-4 relative">
+        <!-- Abstract background elements -->
+        <div
+            class="absolute top-1/4 left-1/4 w-64 h-64 bg-blue-400/20 dark:bg-blue-600/10 rounded-full blur-3xl pointer-events-none -z-10">
+        </div>
+        <div
+            class="absolute bottom-1/4 right-1/4 w-72 h-72 bg-indigo-400/20 dark:bg-indigo-600/10 rounded-full blur-3xl pointer-events-none -z-10">
+        </div>
+
+        <div class="text-center mb-10 z-10">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white mb-4">Get in Touch</h2>
+            <p class="text-gray-600 dark:text-gray-300 max-w-lg mx-auto text-lg">
+                Have questions about the Seller Platform or need technical support? Send us a message and our team will
+                respond shortly.
+            </p>
+        </div>
+
+        <form action="https://formspree.io/f/xkoqnead" method="POST"
+            class="bg-white dark:bg-gray-800 text-gray-900 dark:text-white p-8 sm:p-10 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] dark:shadow-none border border-gray-100 dark:border-gray-700 w-full max-w-lg flex flex-col gap-6 z-10 relative overflow-hidden">
+
+            <div class="w-full">
+                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Display Name</label>
+                <input type="text" name="name" placeholder="John Doe"
+                    class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block p-3 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white transition-colors"
+                    required>
+            </div>
+
+            <div class="w-full">
+                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Email Address</label>
+                <input type="email" name="email" placeholder="example@company.com"
+                    class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block p-3 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white transition-colors"
+                    required>
+            </div>
+
+            <div class="w-full">
+                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Message</label>
+                <textarea name="message" placeholder="How can we help you today?" rows="5"
+                    class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block p-3 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white resize-none transition-colors"
+                    required></textarea>
+            </div>
+
+            <button type="submit"
+                class="mt-2 w-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 shadow-lg shadow-blue-500/30 text-white font-bold py-3.5 rounded-xl focus:ring-4 focus:ring-blue-300 transition-all flex justify-center items-center gap-2">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+
+        </form>
+
+    </main>
+    <footer
+        class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 m-4 mt-auto">
+        <div class="w-full mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
+            <span class="text-sm text-gray-500 dark:text-gray-400 sm:text-center">© 2026 <a href="#"
+                    class="hover:underline text-blue-600 dark:text-blue-400 font-semibold">SalesVista™</a>. All Rights
+                Reserved.
+            </span>
+            <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-gray-500 dark:text-gray-400 sm:mt-0">
+                <li><a href="../../../index.html" class="hover:underline me-4 md:me-6">Home</a></li>
+                <li><a href="../../../src/pages/about/about.html" class="hover:underline me-4 md:me-6">About</a></li>
+                <li><a href="../../../src/pages/Sign in/Signin.html" class="hover:underline me-4 md:me-6">Sign in</a>
+                </li>
+                <li><a href="../../../src/pages/Sign Up/signup.html" class="hover:underline">Sign up</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>
