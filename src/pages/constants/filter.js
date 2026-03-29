@@ -1,4 +1,4 @@
-import { products } from "./data.js";
+import { products } from "../../pages/database/data.js";
 import { displayProducts } from "./dom.js";
 
 const filter = document.getElementById("filter-platform");
@@ -14,9 +14,8 @@ export function filterProducts() {
     let productList = [...products];
 
     const platformVal = filter?.value?.toLowerCase() || "";
-    // Note: searchVal data cleaned globally later inside filter logic
     const searchInput = search?.value?.toLowerCase().trim() || "";
-    
+
     const minVal = minPrice?.value !== "" ? Number(minPrice?.value) : 0;
     const maxVal = maxPrice?.value !== "" ? Number(maxPrice?.value) : Infinity;
     const stockVal = filterStock?.value || "";
@@ -30,13 +29,10 @@ export function filterProducts() {
     }
 
     if (searchInput) {
-        // --- SEARCH FUNCTIONALITIES WITH STRING METHODS ---
-        // 8. split() - Break the search input into an array of individual words (e.g. "red shirt" -> ["red", "shirt"])
         const keywords = searchInput.split(/\s+/);
 
         productList = productList.filter(item => {
             const lowerName = item.name.toLowerCase();
-            // 9. includes() - Check if the product name contains EVERY keyword entered
             return keywords.every(kw => lowerName.includes(kw));
         });
     }
@@ -59,7 +55,6 @@ export function filterProducts() {
             productList.sort((a, b) => b.price - a.price);
             break;
         case "newest":
-            // Better if you have id or timestamp
             productList.sort((a, b) => b.id - a.id);
             break;
         default:

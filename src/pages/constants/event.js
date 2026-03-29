@@ -25,7 +25,6 @@ export const initEvents = () => {
     const cancelBtn = document.getElementById("cancel-btn");
     const updateBtn = document.getElementById("update-btn");
 
-    // ➕ ADD PRODUCT
     form.addEventListener("submit", (e) => {
         e.preventDefault();
 
@@ -33,7 +32,7 @@ export const initEvents = () => {
 
         const newProduct = {
             src: inputs.url.value,
-            platform: inputs.platform.value, // ✅ fixed
+            platform: inputs.platform.value,
             name: inputs.name.value,
             price: Number(inputs.price.value),
             quantity: Number(inputs.quantity.value)
@@ -43,22 +42,19 @@ export const initEvents = () => {
         form.reset();
     });
 
-    // ❌ CANCEL EDIT
     if (cancelBtn) {
         cancelBtn.addEventListener("click", () => {
             editModal.classList.add("hidden");
-            ProductCRUD.currentEditIndex = null; // ✅ reset state
+            ProductCRUD.currentEditIndex = null;
         });
     }
 
-    // 🔄 UPDATE PRODUCT
     if (updateBtn) {
         updateBtn.addEventListener("click", () => {
             ProductCRUD.update(editElements, editModal);
         });
     }
 
-    // 🌍 GLOBAL FUNCTIONS (for onclick in HTML)
     window.deleteProduct = (index) => ProductCRUD.delete(index);
     window.editProduct = (index) =>
         ProductCRUD.startEdit(index, editElements, editModal);

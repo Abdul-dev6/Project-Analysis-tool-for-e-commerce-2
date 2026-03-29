@@ -3,13 +3,12 @@ import { initEvents } from "./event.js";
 import { filterProducts } from "./filter.js";
 import { themeload } from "./theme.js";
 
-// Ensure DOM is fully loaded
 document.addEventListener("DOMContentLoaded", () => {
-    displayProducts();   // 🎯 Initial render
+    displayProducts();
 
-    initEvents();        // 🎯 Attach all event listeners
+    initEvents();
 
-    filterProducts();    // 🎯 Apply default filters (if any)
+    filterProducts();
 
-    themeload();         // 🎯 Load theme (dark/light)
+    themeload();
 });

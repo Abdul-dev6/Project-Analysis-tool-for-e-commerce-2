@@ -1,15 +1,12 @@
 // src/js/dom.js
-import { products } from "./data.js";
+import { products } from "../../pages/database/data.js";
 
 export const displayProducts = (list = products) => {
     const container = document.getElementById("product-container");
     if (!container) return;
     container.innerHTML = list.map((item, index) => {
-        // --- DISPLAY FORMATTING WITH STRING METHODS ---
-        // 10. padStart() - Ensure quantity always displays as at least 3 digits (e.g. "005", "120")
         const formattedQty = String(item.quantity).padStart(3, '0');
 
-        // 11. substring() - Prevent extremely long platform names from breaking the card UI
         let platformName = item.platform || item.Platform || "Unknown";
         if (platformName.length > 15) {
             platformName = platformName.substring(0, 15) + "...";
