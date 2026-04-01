@@ -745,8 +745,50 @@
             </div>
         </div>
     </div>
+    <!-- admin base -->
+    <div
+        class="mb-2 border-2 border-gray-200 dark:border-gray-700 h-min-screen text-black dark:bg-gray-800 dark:text-black  p-10">
+        <h1>Admin Panel</h1>
+        <div class="flex items-center gap-2">
+            <input type="text" id="field-name-input" placeholder="Enter the field name" class="p-2 rounded w-[35%]">
+            <select name="select" id="field-type-select" class="p-2 rounded w-[35%]">
+                <option value="">Select type</option> <!-- Add empty value -->
+                <option value="number">Number</option>
+                <option value="text">Text</option>
+                <option value="boolean">Boolean</option>
+            </select>
+
+            <button id="add-field-btn" class="bg-blue-600 hover:bg-blue-700 text-white rounded p-2 font-semibold">Add
+                field</button>
+            <button id="clear-fields-btn"
+                class="bg-red-600 hover:bg-red-700 text-white rounded px-4 py-2 font-semibold">Clear</button>
+        </div>
+        <div class="flex-col">
+            <h1 class="pt-5">Current fields</h1>
+            <div id="admin-fields"
+                class="flex-col gap-2 min-h-[200px] w-[50%] border-2 border-gray-200 dark:border-gray-700 p-2 rounded overflow-y-auto scrollbar-thin scrollbar-thumb-gray-300 scrollbar-track-gray-100">
+
+            </div>
+            <button id="save-config"
+                class="mt-2 bg-blue-600 hover:bg-blue-700 text-white rounded p-2 font-semibold">Save
+                Configuration</button>
+        </div>
+    </div>
+
+    <div
+        class="mb-2 border-2 border-gray-200 dark:border-gray-700 h-min-screen text-black dark:bg-gray-800 dark:text-black  p-10">
+        <h1>User Side</h1>
+        <div id="user-fields">
+            <form class="text-white" id="dynamic-form" action=""></form>
 
 
+        </div>
+        <button id="submit-form" class="bg-blue-600 hover:bg-blue-700 text-white rounded p-2 font-semibold">Submit
+            data</button>
+        <div id="output">
+
+        </div>
+    </div>
     <footer
         class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 m-4 mt-auto">
         <div class="w-full mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
